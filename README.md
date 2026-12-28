@@ -10,3 +10,6 @@
 
 ## 자람 고객지원
 개인정보처리방침·이용 안내·회원 탈퇴 안내: https://hwang0217-lang.github.io/jareum-downloads/support/
+
+## 토닥 고객지원
+개인정보처리방침·탈퇴와 기록 삭제 안내: https://hwang0217-lang.github.io/jareum-downloads/todak/
